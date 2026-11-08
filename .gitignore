@@ -3,14 +3,15 @@
 *.txt
 *.pyc
 *.pyo
+*.log
+/.venv
 .dist
 .build
-/.venv
+source/.dist
+source/.build
 desktop.ini
-/settings.json
 .sublime-workspace
 *.sublime-workspace
 *.sublime-project
-
-# AI assistant notes — keep local, do not publish
 /CLAUDE.md
+/settings.json
