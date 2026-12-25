@@ -49,7 +49,7 @@ class NateOn():
         return '.'.join([os.path.join(self.target_root, name), 'bak'])
 
     def has_backup(self, name):
-        return '.'.join([os.path.join(self.target_root, name), 'bak'])
+        return os.path.exists(self.get_backup_path(name))
 
     def get_source(self, name):
         with open(self.get_source_path(name), 'rb') as file:
@@ -90,8 +90,7 @@ class NateOn():
             'cyad.nate.com', 'cyad1.nate.com', 'nateonevent.nate.com',
             'nateon.nate.com', 'nokw.nate.com', 'shop.nate.com',
             '203.226.255.7', '203.226.255.11', '211.234.239.59']
-        path = 'C:\\Windows\\System32\\drivers\\etc\\hosts'
-        with open(path, 'r') as file:
+        with open(self.hosts_path, 'r', encoding='utf-8', errors='replace') as file:
             content = file.read()
             for line in content.split('\n'):
                 words = [v.strip('\n\r\t ') for v in line.strip('\n\r\t ').split(' ')]
