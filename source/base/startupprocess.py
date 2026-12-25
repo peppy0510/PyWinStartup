@@ -258,6 +258,8 @@ class StartUpProcess(wx.Timer):
         for hwnd in hwnds:
             # GetStartupInfo
             # top_window = win32gui.GetTopWindow(hwnd)
+            if not win32gui.IsWindowVisible(hwnd):
+                continue
             _tid, _pid = win32process.GetWindowThreadProcessId(hwnd)
             if _pid in pids:
                 _hwnds += [hwnd]
