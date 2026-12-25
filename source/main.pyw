@@ -157,7 +157,7 @@ class TaskBarIcon(wx.adv.TaskBarIcon):
                 icon = ''
             else:
                 working_directory = os.path.dirname(get_current_real_cwd())
-                target_path = 'pythonw.exe'
+                target_path = os.path.join(os.path.dirname(sys.executable), 'pythonw.exe')
                 script = os.path.join(working_directory, 'source', os.path.basename(__file__))
                 arguments = f'"{script}"'
                 icon = os.path.join(working_directory, self.tray_icon_path)
