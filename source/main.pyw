@@ -2,7 +2,7 @@
 
 
 __appname__ = 'PyWinStartup'
-__version__ = '0.2.0'
+__version__ = '0.2.1'
 __author__ = 'Taehong Kim'
 __email__ = 'peppy0510@hotmail.com'
 __license__ = ''
