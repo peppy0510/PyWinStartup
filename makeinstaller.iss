@@ -18,6 +18,8 @@ VersionInfoProductVersion="0.2.0"
 VersionInfoCompany="Taehong Kim"
 VersionInfoCopyright="Taehong Kim"
 ArchitecturesInstallIn64BitMode="x64compatible"
+CloseApplications=force
+RestartApplications=no
 
 [Files]
 Source: ".dist\*"; DestDir: "{app}"; Flags: recursesubdirs
